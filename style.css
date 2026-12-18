@@ -16,3 +16,7 @@ a { color: #c85a2c; }
 .muted { color: #8a6a4f; font-size: 14px; }
 footer { margin-top: 48px; color: #8a6a4f; font-size: 14px; }
 hr { border: 0; border-top: 2px dashed #e7d5bd; margin: 40px 0; }
+.app { display: flex; gap: 18px; align-items: flex-start; }
+.app > img { width: 64px; height: 64px; border-radius: 16px; flex: none; box-shadow: 0 3px 10px rgba(80,50,20,.18); }
+.app h2 { margin: 0 0 6px; }
+@media (max-width: 520px) { .app { flex-direction: column; } }
