@@ -8574,18 +8574,18 @@ _.J$=0
 _.Y$=d
 _.ah$=_.ag$=0},
 aOY(b2,b3){var s,r,q,p,o,n,m,l,k,j,i,h,g,f,e,d,c,b,a,a0,a1,a2,a3,a4,a5=null,a6="shoulderW",a7="eyes",a8="neck",a9="ankle",b0=b3.d,b1=A.ae(b0.h(0,"H"))
-if(b2.y&&b2.z!=null){s=b2.fx
+if(b2.y&&b2.z!=null){s=b2.fy
 r=A.ae(b0.h(0,a6))/s
-q=b1/b2.fy
+q=b1/b2.go
 p=b2.z
 p.toString
-o=b2.dy
-n=b2.dx
+o=b2.fr
+n=b2.dy
 if(n==="head"&&o!=null){m=A.ae(b0.h(0,"headW"))/o[0]
 s=A.ae(b0.h(0,"headCx"))+(p[0]-o[1])*m
 b0=A.ae(b0.h(0,a7))+(p[1]-o[2])*m
 return A.b([new A.dR(new A.j(s,b0,s+p[2]*m,b0+p[3]*m),!1,a5)],t.C)}if(n==="neck"&&o!=null){m=A.ae(b0.h(0,a6))/s
-s=A.ae(b0.h(0,"cx"))+(p[0]-b2.fr)*m
+s=A.ae(b0.h(0,"cx"))+(p[0]-b2.fx)*m
 b0=A.ae(b0.h(0,a8))+(p[1]-o[3])*m
 return A.b([new A.dR(new A.j(s,b0,s+p[2]*m,b0+p[3]*m),!1,a5)],t.C)}if(n==="feet"&&o!=null&&o.length>=13)return A.axW(p,o,b3)
 if(n==="wrist"&&o!=null&&o.length>=8){l=b3.jG("wristL")
@@ -8602,7 +8602,7 @@ h=o[5]
 g=o[7]
 j=s+(p[0]-j)*i
 g=(n+b0)/2+(p[1]-(h+g)/2)*m
-return A.b([new A.dR(new A.j(j,g,j+p[2]*i,g+p[3]*m),!1,a5)],t.C)}b0=A.ae(b0.h(0,"cx"))+(p[0]-b2.fr)*r
+return A.b([new A.dR(new A.j(j,g,j+p[2]*i,g+p[3]*m),!1,a5)],t.C)}b0=A.ae(b0.h(0,"cx"))+(p[0]-b2.fx)*r
 s=p[1]*q
 return A.b([new A.dR(new A.j(b0,s,b0+p[2]*r,s+p[3]*q),!1,a5)],t.C)}f=A.ae(b0.h(0,"cx"))
 e=A.ae(b0.h(0,"headW"))
@@ -8697,23 +8697,23 @@ s=e-1
 n=h+1
 m=o+d
 return A.b([new A.dR(new A.j(q,e,q+d,h),!1,new A.j(q-1,s,j+(f-r)*g,n)),new A.dR(new A.j(o,e,m,h),!1,new A.j(i+(f-p)*g,s,m+1,n))],t.C)},
-aDm(a,b,c){var s,r,q,p,o=a.dy
-if(a.dx==="feet"&&o!=null&&o.length>=13)return A.axW(b,o,c)
+aDm(a,b,c){var s,r,q,p,o=a.fr
+if(a.dy==="feet"&&o!=null&&o.length>=13)return A.axW(b,o,c)
 s=c.d
-r=A.ae(s.h(0,"shoulderW"))/a.fx
-q=A.ae(s.h(0,"H"))/a.fy
-s=A.ae(s.h(0,"cx"))+(b[0]-a.fr)*r
+r=A.ae(s.h(0,"shoulderW"))/a.fy
+q=A.ae(s.h(0,"H"))/a.go
+s=A.ae(s.h(0,"cx"))+(b[0]-a.fx)*r
 p=b[1]*q
 return A.b([new A.dR(new A.j(s,p,s+b[2]*r,p+b[3]*q),!1,null)],t.C)},
-aOZ(a,b){var s,r=a.cy,q=a.dy
+aOZ(a,b){var s,r=a.db,q=a.fr
 if(r==null)return B.l1
-if(a.dx==="feet"&&q!=null&&q.length>=13)return A.axW(r,q,b)
+if(a.dy==="feet"&&q!=null&&q.length>=13)return A.axW(r,q,b)
 s=A.aP_(a,b)
 return s==null?B.l1:A.b([new A.dR(s,!1,null)],t.C)},
-aP_(a,b){var s,r,q,p,o,n,m,l,k,j,i,h,g,f=a.cy
+aP_(a,b){var s,r,q,p,o,n,m,l,k,j,i,h,g,f=a.db
 if(f==null)return null
-s=a.dy
-if(a.dx==="feet"&&s!=null&&s.length>=13){r=b.jG("footL")
+s=a.fr
+if(a.dy==="feet"&&s!=null&&s.length>=13){r=b.jG("footL")
 q=b.jG("footR")
 p=r[0]
 o=r[1]
@@ -8726,9 +8726,9 @@ i=s[9]
 i=((p+o)/2+(n+m)/2)/2+(f[0]-(j+i)/2)*k
 l=A.ae(l.h(0,"sole"))+(f[1]-s[10])*k
 return new A.j(i,l,i+f[2]*k,l+f[3]*k)}p=b.d
-h=A.ae(p.h(0,"shoulderW"))/a.fx
-g=A.ae(p.h(0,"H"))/a.fy
-p=A.ae(p.h(0,"cx"))+(f[0]-a.fr)*h
+h=A.ae(p.h(0,"shoulderW"))/a.fy
+g=A.ae(p.h(0,"H"))/a.go
+p=A.ae(p.h(0,"cx"))+(f[0]-a.fx)*h
 o=f[1]*g
 return new A.j(p,o,p+f[2]*h,o+f[3]*g)},
 aOX(a,b){var s,r,q,p,o,n=a.at,m=a.ax
@@ -8830,36 +8830,37 @@ r=A.mm(a.h(0,"baseLum"))
 if(r==null)r=null
 return new A.iL(q,p,A.ae(a.h(0,"w")),A.ae(a.h(0,"h")),A.ae(a.h(0,"k")),A.ae(a.h(0,"dyH")),A.ae(a.h(0,"hcx")),A.ae(a.h(0,"top")),A.ae(a.h(0,"hw")),o,l,s,r,n,m)},
 aNJ(a){return A.aNI(a)},
-aNI(a6){var s,r,q,p,o,n,m,l,k,j,i,h,g,f,e,d,c,b=a6.h(0,"id"),a=a6.h(0,"cat"),a0=a6.h(0,"style"),a1=a6.h(0,"img"),a2=A.ae(a6.h(0,"w")),a3=A.ae(a6.h(0,"h")),a4=A.ae(a6.h(0,"w8")),a5=A.ae(a6.h(0,"w12"))
-A.ae(a6.h(0,"w50"))
-s=J.d(a6.h(0,"fitted"),!0)
+aNI(a7){var s,r,q,p,o,n,m,l,k,j,i,h,g,f,e,d,c,b,a=a7.h(0,"id"),a0=a7.h(0,"cat"),a1=a7.h(0,"style"),a2=a7.h(0,"img"),a3=A.ae(a7.h(0,"w")),a4=A.ae(a7.h(0,"h")),a5=A.ae(a7.h(0,"w8")),a6=A.ae(a7.h(0,"w12"))
+A.ae(a7.h(0,"w50"))
+s=J.d(a7.h(0,"fitted"),!0)
 r=t.kc
-q=r.a(a6.h(0,"fbox"))
+q=r.a(a7.h(0,"fbox"))
 if(q==null)q=null
 else{q=J.eM(q,new A.a71(),t.i)
-q=A.V(q,q.$ti.i("an.E"))}p=a6.h(0,"lens")
-o=a6.h(0,"arm")
-n=a6.h(0,"erase")
-m=A.wX(a6.h(0,"abox"))
-l=A.wX(a6.h(0,"ebox"))
-k=J.d(a6.h(0,"coversWrist"),!0)
-j=J.d(a6.h(0,"coversNeck"),!0)
-i=a6.h(0,"skin")
-h=r.a(a6.h(0,"pbox"))
-if(h==null)h=null
-else{h=J.eM(h,new A.a72(),t.i)
-h=A.V(h,h.$ti.i("an.E"))}g=J.d(a6.h(0,"armsFront"),!1)
-f=a6.h(0,"anchor")
-r=r.a(a6.h(0,"ta"))
+q=A.V(q,q.$ti.i("an.E"))}p=a7.h(0,"lens")
+o=a7.h(0,"thumb")
+n=a7.h(0,"arm")
+m=a7.h(0,"erase")
+l=A.wX(a7.h(0,"abox"))
+k=A.wX(a7.h(0,"ebox"))
+j=J.d(a7.h(0,"coversWrist"),!0)
+i=J.d(a7.h(0,"coversNeck"),!0)
+h=a7.h(0,"skin")
+g=r.a(a7.h(0,"pbox"))
+if(g==null)g=null
+else{g=J.eM(g,new A.a72(),t.i)
+g=A.V(g,g.$ti.i("an.E"))}f=J.d(a7.h(0,"armsFront"),!1)
+e=a7.h(0,"anchor")
+r=r.a(a7.h(0,"ta"))
 if(r==null)r=null
 else{r=J.eM(r,new A.a73(),t.i)
-r=A.V(r,r.$ti.i("an.E"))}e=A.mm(a6.h(0,"tcx"))
-if(e==null)e=0
-d=A.mm(a6.h(0,"tsw"))
-if(d==null)d=1
-c=A.mm(a6.h(0,"tH"))
+r=A.V(r,r.$ti.i("an.E"))}d=A.mm(a7.h(0,"tcx"))
+if(d==null)d=0
+c=A.mm(a7.h(0,"tsw"))
 if(c==null)c=1
-return new A.et(b,a,a0,a1,a2,a3,a4,a5,s,q,p,o,n,m,l,k,j,i,h,!g,f,r,e,d,c)},
+b=A.mm(a7.h(0,"tH"))
+if(b==null)b=1
+return new A.et(a,a0,a1,a2,a3,a4,a5,a6,s,q,p,o,n,m,l,k,j,i,h,g,!f,e,r,d,c,b)},
 a85(){var s=0,r=A.N(t.SR),q,p,o,n,m,l,k,j,i,h
 var $async$a85=A.O(function(a,b){if(a===1)return A.K(b,r)
 for(;;)switch(s){case 0:i=$.eW
@@ -8873,7 +8874,7 @@ o=new A.a86(p)
 n=o.$1$2("items",A.aWf(),t.Ow)
 for(i=new A.cA(n,n.r,n.e);i.v();){m=i.d
 for(l=J.cq(m),k=l.ga4(m);k.v();){j=k.gL()
-j.go=B.UG.t(0,j.a)}l.ev(m,new A.a88())}i=o.$1$2("chars",A.aWd(),t.BC)
+j.id=B.UG.t(0,j.a)}l.ev(m,new A.a88())}i=o.$1$2("chars",A.aWd(),t.BC)
 m=o.$1$2("hairs",A.aWe(),t.oS)
 l=J.eM(t.j.a(J.fz(p,"backgrounds")),new A.a89(),t.n7)
 l=A.V(l,l.$ti.i("an.E"))
@@ -8928,7 +8929,7 @@ _.Q=l
 _.as=m
 _.at=n
 _.ax=o},
-et:function et(a,b,c,d,e,f,g,h,i,j,k,l,m,n,o,p,q,r,s,a0,a1,a2,a3,a4,a5){var _=this
+et:function et(a,b,c,d,e,f,g,h,i,j,k,l,m,n,o,p,q,r,s,a0,a1,a2,a3,a4,a5,a6){var _=this
 _.a=a
 _.b=b
 _.c=c
@@ -8954,7 +8955,8 @@ _.dy=a2
 _.fr=a3
 _.fx=a4
 _.fy=a5
-_.go=!1},
+_.go=a6
+_.id=!1},
 a71:function a71(){},
 a72:function a72(){},
 a73:function a73(){},
@@ -45262,8 +45264,8 @@ aec(){var s,r,q,p,o,n,m,l,k=A.b([],t.s)
 for(s=this.b,r=s.a,s=s.z,q=!1,p=!1,o=0;o<5;++o){n=B.KN[o]
 m=s.h(0,n)
 l=m==null?null:$.eW.mT(r,m.a)
-if(!p&&l!=null&&l.y&&l.ch&&n!=="shoes"&&n!=="bottom"){k.push("wrist")
-p=!0}if(n==="outer"&&!q&&l!=null&&l.CW){k.push("neck")
+if(!p&&l!=null&&l.y&&l.CW&&n!=="shoes"&&n!=="bottom"){k.push("wrist")
+p=!0}if(n==="outer"&&!q&&l!=null&&l.cx){k.push("neck")
 q=!0}k.push(n)}if(!q)k.push("neck")
 return k},
 aF(c8,c9){var s,r,q,p,o,n,m,l,k,j,i,h,g,f,e,d,c,b,a,a0,a1,a2,a3,a4,a5,a6,a7,a8,a9,b0,b1,b2,b3,b4,b5,b6,b7,b8,b9,c0,c1,c2=this,c3=null,c4=$.eW,c5=c2.b,c6=c5.a,c7=c4.a.h(0,c6)
@@ -45293,7 +45295,7 @@ m=0+A.ae(c7.h(0,"W"))
 l=0+A.ae(c7.h(0,"H"))
 i=new A.j(0,0,m,l)
 h=c2.UF("shoes")
-if(h!=null&&h.at!=null&&h.ay!=null){g=h.at
+if(h!=null&&h.ax!=null&&h.ch!=null){g=h.ax
 g.toString
 f=q.dj(g)}else f=c3
 g=j!=null
@@ -45312,7 +45314,7 @@ c2.lf(c8,j,i,c)
 c=A.a1()
 c.a=B.mT
 c2.lf(c8,d,i,c)
-k.restore()}}if(e){e=h.ay
+k.restore()}}if(e){e=h.ch
 e.toString
 e=A.aDm(h,e,s)
 c=e.length
@@ -45346,7 +45348,7 @@ c7=c.length
 if(c7!==0&&g)for(c6=m+4,l+=4,m=q.a,g=$.aJ.a,a0=0;a0<c.length;c.length===c7||(0,A.u)(c),++a0){e=c[a0]
 a8=e.a
 a9=e.b
-e=a8.as
+e=a8.at
 e.toString
 b0=m.h(0,e)
 b=b0==null
@@ -45382,7 +45384,7 @@ if(b===$.aJ)A.af(A.pM(g))
 b=b.TileMode.Clamp
 k.saveLayer.apply(k,[b1,e,null,null,b])
 b1.delete()
-e=a8.ax
+e=a8.ay
 e.toString
 e=A.aDm(a8,e,s)
 b=e.length
@@ -45396,7 +45398,7 @@ for(;;){if(!(a0<m)){b3=c3
 break}b4=e.h(0,c7[a0])
 a8=b4==null?c3:$.eW.mT(c6,b4.a)
 if(a8!=null&&a8.y){b3=a8
-break}++a0}if(b3!=null){b5=b3.db
+break}++a0}if(b3!=null){b5=b3.dx
 b6=b5?s.x:s.w
 b7=b5?s.ay:s.ax
 b0=b6==null?c3:q.dj(b6)
@@ -45423,7 +45425,7 @@ else{$.S()
 c5=A.a1()
 c5.z=B.aY
 c6=r.as
-c5.Q=A.I7(B.d.bv(c6==null?0.3:c6,0.12,0.9),A.aF(c0),0)}c2.lf(c8,b8,b9,c5)}}for(a0=0;a0<3;++a0)c2.DR(c8,s,B.L9[a0])
+c5.Q=A.I7(B.d.bv(c6==null?0.3:c6,0.12,0.9),A.aF(c0),0)}c2.lf(c8,b8,b9,c5)}}for(a0=0;a0<3;++a0)c2.DR(c8,s,B.L8[a0])
 k.restore()},
 DR(a,b,a0){var s,r,q,p,o,n,m,l,k,j,i,h,g,f,e=this,d=e.b,c=d.z.h(0,a0)
 if(c==null)return
@@ -45437,10 +45439,10 @@ p=A.a1()
 p.z=B.aY
 p.f=!0
 p.Q=new A.fL(A.aF(c.b),B.fH,null,B.ep)
-if(a0==="shoes"&&s.cx!=null){o=s.cx
+if(a0==="shoes"&&s.cy!=null){o=s.cy
 o.toString
 n=r.dj(o)
-m=s.cy
+m=s.db
 if(n!=null&&m!=null){l=A.a1()
 l.z=B.aY
 d=d.d
@@ -45545,7 +45547,7 @@ p.a.Oz(p.c,p.d,s,new A.j(r,q,r+b[2],q+b[3]))},
 $S:344}
 A.a_V.prototype={
 $1(a){var s=this.a.UF(a)
-return s!=null&&s.y&&s.as!=null&&s.ax!=null?s:null},
+return s!=null&&s.y&&s.at!=null&&s.ay!=null?s:null},
 $S:351}
 A.a_O.prototype={
 $1(a){var s,r
@@ -45998,8 +46000,8 @@ A.a87.prototype={
 $1(a){return this.a.$1(A.pP(a,t.N,t.z))},
 $S(){return this.b.i("0(@)")}}
 A.a88.prototype={
-$2(a,b){var s=b.go?1:0
-return s-(a.go?1:0)},
+$2(a,b){var s=b.id?1:0
+return s-(a.id?1:0)},
 $S:380}
 A.a89.prototype={
 $1(a){var s=t.N,r=A.pP(a,s,t.z)
@@ -46274,7 +46276,7 @@ akH(a){var s
 if(a==null)return 1
 s=a.a
 if(!s&&a.b==="face")return 3
-if(s&&a.b==="shoes")return 2.4
+if(s&&a.b==="shoes")return 2
 return 1},
 akG(a,b){var s=this.d
 if(s!=null&&s.a&&s.b==="shoes")return this.a9e(a,b)
@@ -46283,7 +46285,7 @@ a9e(a,b){var s,r=$.eW.a.h(0,a.a)
 r.toString
 r=J.ZV(r,new A.anE(a),new A.anF(r)).d
 s=b/(A.ae(r.h(0,"H"))*1.1)
-return new A.da(0,((A.ae(r.h(0,"H"))*0.07+A.ae(r.h(0,"sole")))*s-0.04*A.ae(r.h(0,"H"))*s)/b*2-1)},
+return new A.da(0,((A.ae(r.h(0,"H"))*0.07+A.ae(r.h(0,"sole")))*s+0.01*A.ae(r.h(0,"H"))*s)/b*2-1)},
 a9d(a,b){var s,r,q,p,o=$.eW.a.h(0,a.a)
 o.toString
 o=J.ZV(o,new A.anC(a),new A.anD(o)).d
@@ -46687,9 +46689,10 @@ m=m?o:n.a
 l=s.a
 r=m===l
 m=p.b
-q=s.go&&!m.e.t(0,l)
-n=r?A.aF(n.b):o
-n=A.b([new A.bx(B.k4,A.mZ(s.d,220,n,B.fH,B.bR,B.fM,o,o,o),o)],t.p)
+q=s.id&&!m.e.t(0,l)
+l=s.as
+if(l==null)l=s.d
+n=A.b([new A.bx(B.k4,A.mZ(l,220,r?A.aF(n.b):o,B.fH,B.bR,B.fM,o,o,o),o)],t.p)
 if(q)n.push(B.Bo)
 return new A.ip(A.fZ(B.bt,n,B.R,B.iE,o),r,new A.a4q(q,p.e,m,s),o)},
 $S:58}
@@ -96037,7 +96040,7 @@ B.KQ=s([],t.n)
 B.KP=s([],t.t)
 B.l3=s([],t.ee)
 B.L3=s([],t.XS)
-B.L9=s(["glasses","hat","hand"],t.s)
+B.L8=s(["glasses","hat","hand"],t.s)
 B.La=s(["pink","blue","purple","green","red","yellow","black","white"],t.s)
 B.Cp=new A.cV(0,B.bQ,B.cV,B.i,10)
 B.Lg=s([B.Cp],t.sq)
@@ -97356,8 +97359,8 @@ B.L5=s(["full"],t.s)
 B.SG=new A.bV("slot",B.L5)
 B.L7=s(["glasses"],t.s)
 B.SH=new A.bV("slot",B.L7)
-B.L8=s(["glasses","hat"],t.s)
-B.SI=new A.bV("slot",B.L8)
+B.L9=s(["glasses","wrist"],t.s)
+B.SI=new A.bV("slot",B.L9)
 B.Le=s(["hand"],t.s)
 B.SJ=new A.bV("slot",B.Le)
 B.Ls=s(["neck","wrist"],t.s)
