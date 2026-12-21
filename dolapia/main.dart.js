@@ -47128,17 +47128,17 @@ ao(){return new A.WR()}}
 A.WR.prototype={
 aH(){this.aX()
 this.pu()},
-pu(){var s=0,r=A.L(t.H),q,p=this,o,n,m,l,k,j,i,h,g
+pu(){var s=0,r=A.L(t.H),q,p=this,o,n,m,l,k,j,i,h,g,f,e
 var $async$pu=A.M(function(a,b){if(a===1)return A.I(b,r)
-for(;;)switch(s){case 0:h=t.z
-g=A.mW(B.eI,null,h)
+for(;;)switch(s){case 0:f=t.z
+e=A.mW(B.eI,null,f)
 s=3
 return A.F(A.a8j(),$async$pu)
 case 3:s=4
 return A.F(A.abx(),$async$pu)
 case 4:$.Ir().IN()
 s=5
-return A.F(g,$async$pu)
+return A.F(e,$async$pu)
 case 5:o=p.c
 if(o==null){s=1
 break}n=t.x0
@@ -47165,15 +47165,21 @@ if(k.$1("hairc")!=null)m.wa(k.$1("hairc"))
 o=l.h(0,"wear")
 o=B.c.ga5(A.b((o==null?"":o).split(","),t.s))
 n=new A.o2(o,new A.asR())
-while(n.v()){j=o.gL()
-i=$.ek.kI(m.d,j)
-if(i!=null)m.KI(i)}o=p.c
+j=m.r
+while(n.v()){i=o.gL()
+h=$.ek.kI(m.d,i)
+if(h!=null){i=j.h(0,m.d).z
+g=h.b
+i=i.h(0,g==="shoes2"?"shoes":g)
+i=i==null?null:i.a
+i=i!==h.a}else i=!1
+if(i)m.KI(h)}o=p.c
 o.toString
-A.d5(o,!1).vw(A.aaz(new A.asS(l),null,h))
+A.d5(o,!1).vw(A.aaz(new A.asS(l),null,f))
 s=1
 break}o=p.c
 o.toString
-A.d5(o,!1).vw(A.ayo(new A.asT(m),B.bG,null,B.dA,new A.asU(),h))
+A.d5(o,!1).vw(A.ayo(new A.asT(m),B.bG,null,B.dA,new A.asU(),f))
 case 1:return A.J(q,r)}})
 return A.K($async$pu,r)},
 K(a){var s=null
